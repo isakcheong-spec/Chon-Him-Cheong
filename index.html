@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>F5B_3_Isak_20260628</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="zh-HK">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>張浚謙 Isak Cheong - 個人履歷</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- ===== 頂部欄：導航 + 語言切換 ===== -->
+  <div class="top-bar">
+    <nav class="nav-links" id="navLinks">
+      <a href="#about" id="navAbout">關於我</a>
+      <a href="#academics" id="navAcademics">學術成就</a>
+      <a href="#eca" id="navActivities">課外活動</a>
+      <a href="#certificates" id="navCertificates">證書</a>
+      <a href="#portfolio" id="navPortfolio">作品</a>
+    </nav>
+    <button id="langToggle" onclick="toggleLanguage()">🌐 English</button>
+  </div>
+
+  <div class="container">
+
+    <!-- ===== HEADER：個人資料 ===== -->
+    <header>
+      <div class="profile">
+        <img src="https://i.postimg.cc/VNnhh2vf/Isak.jpg" alt="我的大頭照" class="avatar" onclick="openImageModal(this.src)">
+        <h1 id="name">張浚謙 Isak</h1>
+        <p class="title" id="title">F5B 3</p>
+        <p class="school" id="school">聖若瑟教區中學第五校（2025-2027）<br>粤華中學（2020-2025）</p>
+        <div class="contact">
+          <a href="mailto:isakcheong@gmail.com"><i class="fas fa-envelope"></i> <span id="emailLabel">isakcheong@gmail.com</span></a>
+          <a href="tel:+85366607526"><i class="fas fa-phone"></i> <span id="phoneLabel">+853 66607526</span></a>
+          <a href="#" target="_blank"><i class="fab fa-linkedin"></i> <span id="linkedinLabel">LinkedIn</span></a>
+          <a href="#" target="_blank"><i class="fab fa-github"></i> <span id="githubLabel">GitHub</span></a>
+        </div>
+      </div>
+    </header>
+
+    <!-- ===== ABOUT：自我介紹 ===== -->
+    <section class="about" id="about">
+      <h2 id="aboutTitle">📖 關於我</h2>
+      <p id="aboutText">
+        我大學打算專修數據科學以及經濟科等一些和數據有關的科目。因為我自從F4（還在粵華中學），參加了一個MYS的比賽，發現自己很喜歡對着一些數字作分析。於是便在轉校之前的一個暑假，去到康橋教育中心詢問一下有哪些科目適合做和足球以及數據相關的IAL科目。所以我便揀選了Math, Further Math，以及Economics作為我的IAL。
+      </p>
+      <p id="aboutText2">
+        而我在F5時完成了一個EPQ課程，這是我做了一些數據分析來探討最近10年足球球員轉會費的差異，我認為我最大的優點是可以將我的興趣結合在學習方面，讓我可以更加喜歡學習和自己的興趣。
+      </p>
+    </section>
+
+    <!-- ===== ACADEMICS：學術成就 ===== -->
+    <section class="academics" id="academics">
+      <h2 id="academicTitle">📚 學術成就</h2>
+      <div class="academic-grid">
+        <div class="academic-card">
+          <h3 id="ialTitle">🎯 Edexcel IAL 目標</h3>
+          <ul id="ialList">
+            <li><strong>數學：</strong> A*</li>
+            <li><strong>進階數學：</strong> A</li>
+            <li><strong>經濟學：</strong> A</li>
+          </ul>
+        </div>
+        <div class="academic-card">
+          <h3 id="epqTitle">📝 EPQ 研究項目</h3>
+          <p id="epqText">已完成 EPQ（延伸項目學位課程）單元二的調查研究計畫，探討最近10年足球球員轉會費的差異，運用數據分析技巧進行深入研究。</p>
+          <p id="epqTarget" style="color: #3182ce; font-weight: 700; margin-top: 8px;">🎯 目標：A</p>
+        </div>
+        <div class="academic-card">
+          <h3 id="ieltsTitle">🌏 IELTS 目標</h3>
+          <p id="ieltsText" style="font-size: 1.8rem; font-weight: 700; color: #3182ce;">目標 7.0 分</p>
+          <p id="ieltsSub" style="color: #4a5568; font-size: 0.95rem; margin-top: 8px;">希望透過流利且精準的語言能力，與世界頂尖的學術理論對話。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ECA：課外活動 ===== -->
+    <section class="eca" id="eca">
+      <h2 id="ecaTitle">⚽ 課外活動與服務</h2>
+      <div class="eca-grid">
+        <div class="eca-card">
+          <i class="fas fa-hands-helping"></i>
+          <h3 id="eca1Title">義工服務</h3>
+          <p id="eca1Text">從小學到中學積極投身校內外義工服務，加入環境優化小組，培養社會與環境責任感。</p>
+        </div>
+        <div class="eca-card">
+          <i class="fas fa-crown"></i>
+          <h3 id="eca5Title">Katso 領袖計劃</h3>
+          <p id="eca5Text">作為領袖策劃活動，包含慈善工作及義工服務課程，培養領導力與活動策劃能力。</p>
+        </div>
+        <div class="eca-card">
+          <i class="fas fa-shield-alt"></i>
+          <h3 id="eca2Title">風紀隊</h3>
+          <p id="eca2Text">擔任風紀隊成員，學會公正無私、嚴守紀律，在規則與同儕需求之間取得平衡。</p>
+        </div>
+        <div class="eca-card">
+          <i class="fas fa-users"></i>
+          <h3 id="eca3Title">學生會</h3>
+          <p id="eca3Text">擔任學生會幹部，具備領導力與跨部門溝通技巧，組織校園活動。</p>
+        </div>
+        <div class="eca-card">
+          <i class="fas fa-futbol"></i>
+          <h3 id="eca4Title">足球校隊</h3>
+          <p id="eca4Text">足球校隊成員，深刻體會國際校隊的團隊精神，增強抗壓能力。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CERTIFICATES：證書與獎項 ===== -->
+    <section class="certificates" id="certificates">
+      <h2 id="certTitle">📜 證書與獎項</h2>
+      <p id="certSub" style="color: #718096; margin-bottom: 20px;">以下係我中學階段獲得嘅證書及獎項（共20項）：</p>
+      <div class="cert-nav">
+        <button id="certPrev" onclick="changeCertPage(-1)" disabled>◀ 上一頁</button>
+        <span id="certPageInfo">第 1 / 2 頁</span>
+        <button id="certNext" onclick="changeCertPage(1)">下一頁 ▶</button>
+      </div>
+      <div class="cert-grid" id="certGrid1"></div>
+      <div class="cert-grid" id="certGrid2" style="display: none;"></div>
+    </section>
+
+    <!-- ===== PORTFOLIO：個人作品 ===== -->
+    <section class="portfolio" id="portfolio">
+      <h2 id="portfolioTitle">🚀 個人作品</h2>
+      <p id="portfolioSub" style="color: #718096; margin-bottom: 20px;">展示我嘅程式設計、多媒體製作及競賽成果：</p>
+      <div class="portfolio-grid">
+        <div class="project-card">
+          <img src="https://i.postimg.cc/tgRB9RpC/IMG-4213.png" alt="EPQ研究" class="clickable-img" onclick="openImageModal(this.src)">
+          <h3 id="project1Title">EPQ 研究項目：足球轉會費數據分析</h3>
+          <p id="project1Desc">使用 Python 及 Excel 分析近10年足球球員轉會費數據，探討市場趨勢及經濟因素。</p>
+          <div class="tags" id="project1Tags">
+            <span id="tag1-1">Python</span>
+            <span id="tag1-2">數據分析</span>
+            <span id="tag1-3">經濟學</span>
+          </div>
+          <button class="btn" onclick="openDemo('project1')" id="project1Btn">📊 睇 Demo →</button>
+        </div>
+        <div class="project-card">
+          <img src="https://i.postimg.cc/mZ9JXDDg/IMG-4214.png" alt="MYS2024" class="clickable-img" onclick="openImageModal(this.src)">
+          <h3 id="project2Title">MYS 2024：便攜式風力發電機研究</h3>
+          <p id="project2Desc">研究不同葉片形狀對便攜式風力發電機功率及光強度嘅影響，提出可再生能源方案。</p>
+          <div class="tags" id="project2Tags">
+            <span id="tag2-1">科學研究</span>
+            <span id="tag2-2">可再生能源</span>
+            <span id="tag2-3">實驗設計</span>
+          </div>
+          <button class="btn" onclick="openDemo('project2')" id="project2Btn">📊 睇 Demo →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+      <p>© 2026 張浚謙 Isak. All Rights Reserved.</p>
+      <div class="footer-social">
+        <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="mailto:isakcheong@gmail.com"><i class="fas fa-envelope"></i></a>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- ===== DEMO 彈窗 ===== -->
+  <div id="demoModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeDemo()">&times;</span>
+      <h2 id="demoTitle">作品詳細</h2>
+      <div id="demoBody"></div>
+    </div>
+  </div>
+
+  <!-- ===== 圖片放大彈窗 ===== -->
+  <div id="imageModal" class="modal" onclick="closeImageModal()">
+    <div class="modal-content image-modal-content" onclick="event.stopPropagation();">
+      <span class="close" onclick="closeImageModal()">&times;</span>
+      <img id="imageModalSrc" src="" alt="放大圖片" style="width:100%; height:auto; border-radius:12px;">
+    </div>
+  </div>
+
+</body>
+
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
